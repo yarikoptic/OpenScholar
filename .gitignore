@@ -46,6 +46,7 @@ htmlcov/
 .coverage
 .coverage.*
 .cache
+.npm
 nosetests.xml
 coverage.xml
 *.cover
