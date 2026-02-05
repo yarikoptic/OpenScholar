@@ -235,7 +235,7 @@ class Llama3Tokenizer(ModelTokenizer, Transform):
 
         Args:
             messages (List[Message]): The list of messages to tokenize.
-            add_eos (bool): Wether to add the tokenizer's eos_id. Default True.
+            add_eos (bool): Whether to add the tokenizer's eos_id. Default True.
 
         Returns:
             Tuple[List[int], List[bool]]: The list of token ids and the list of masks.

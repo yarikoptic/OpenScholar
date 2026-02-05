@@ -257,7 +257,7 @@ class VisionTransformer(nn.Module):
         Processes images and returns the tokens and hidden states.
 
         Multiple images per sample: we add a dimension n_imgs to the input. This is useful when a single
-        sample constains multiple images, for example:
+        sample contains multiple images, for example:
 
         - sample 1: "<image> what animal is this?"
         - sample 2: "I like <image> more than <image>"

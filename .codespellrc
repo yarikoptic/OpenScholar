@@ -3,4 +3,6 @@
 skip = .git*,*.svg,*.css,.codespellrc,.cache,.npm,**/tests/assets/*
 check-hidden = true
 # ignore-regex =
-# ignore-words-list =
+# Ignore: Asai (author name), te (language code), ans (variable for answers),
+# inpt (intentional abbreviation), finnished/resturant/strin (test data)
+ignore-words-list = asai,te,ans,inpt,finnished,resturant,strin

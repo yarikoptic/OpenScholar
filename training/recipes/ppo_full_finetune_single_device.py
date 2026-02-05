@@ -668,7 +668,7 @@ class PPOFullFinetuneRecipeSingleDevice(FTRecipeInterface):
         2. Estimate logprobs of the generated responses using the current policy.
         3. Estimate values from the generated responses using the current value function.
         4. Replace any tokens in the response after the first stop token (usually EOS token) with padding,
-            producting truncated responses.
+            producing truncated responses.
         5. Run the reward model on the (query, truncated-response) pairs.
         6. Mask out all the invalid values in the trajectory due to padding tokens.
 
