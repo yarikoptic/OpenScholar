@@ -26,7 +26,7 @@ _PHI3_MINI = {
 
 def phi3_hf_to_tune(state_dict: Dict[str, torch.Tensor]) -> Dict[str, torch.Tensor]:
     """
-    Convertor from HF state dict to torchtune state dict. This handles:
+    Converter from HF state dict to torchtune state dict. This handles:
     - Splitting the fused q,k and v matrix
     - Splitting the fused gate and up projection matrix
     """
@@ -54,7 +54,7 @@ def phi3_hf_to_tune(state_dict: Dict[str, torch.Tensor]) -> Dict[str, torch.Tens
 
 def phi3_tune_to_hf(state_dict: Dict[str, torch.Tensor]) -> Dict[str, torch.Tensor]:
     """
-    Convertor from torchtune state dict to HF state dict. This handles:
+    Converter from torchtune state dict to HF state dict. This handles:
     - Fusing q,k and v matrix
     - Fusing gate and up projection matrix
     """

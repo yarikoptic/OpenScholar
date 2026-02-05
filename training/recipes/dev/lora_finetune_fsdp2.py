@@ -47,7 +47,7 @@ class LoRAFinetuneRecipeDistributed(FTRecipeInterface):
     distributed training and can be run on a single node (1 to 8 GPUs).
 
     Features:
-        - FSDP. Supported using PyTorch's FSDP APIs. DDP is currently not supported. Traning on CPU is not
+        - FSDP. Supported using PyTorch's FSDP APIs. DDP is currently not supported. Training on CPU is not
             supported.
 
         - Activation Checkpointing. This can be controlled using the ``activation_checkpointing``
@@ -162,7 +162,7 @@ class LoRAFinetuneRecipeDistributed(FTRecipeInterface):
                 raise ValueError(
                     "Adapter weights not found. Please ensure a valid adapter checkpoint is provided."
                 )
-            # _update_recipe_state will throw an exception if the recipe state is not corrctly loaded
+            # _update_recipe_state will throw an exception if the recipe state is not correctly loaded
             # no need to check here
             self._update_recipe_state(checkpoint_dict)
         return checkpoint_dict

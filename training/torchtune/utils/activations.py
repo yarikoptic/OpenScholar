@@ -14,7 +14,7 @@ from torch.distributed.algorithms._checkpoint.checkpoint_wrapper import (
 from torch.utils.checkpoint import checkpoint
 
 
-# Uses PTD FSDP AC wrapper
+# Uses PDF FSDP AC wrapper
 # currently selective per layer checkpointing are supported
 def checkpoint_wrapper(module, ac_mode, ac_style):
 

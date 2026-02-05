@@ -14,7 +14,7 @@ class RMSNorm(nn.Module):
     Implements Root Mean Square Normalization introduced in
     https://arxiv.org/abs/1910.07467.
 
-    Reference implementation (used for correctness verfication)
+    Reference implementation (used for correctness verification)
     can be found here:
     https://github.com/facebookresearch/llama/blob/main/llama/model.py
 

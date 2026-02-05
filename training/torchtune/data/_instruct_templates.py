@@ -63,7 +63,7 @@ class AlpacaInstructTemplate(InstructTemplate):
         Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
         ### Instruction:
-        <YOUR INSTRUCITON HERE>
+        <YOUR INSTRUCTION HERE>
 
         ### Response:
 

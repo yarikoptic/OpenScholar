@@ -621,7 +621,7 @@ class OpenScholar(object):
                     ctx["title"] = ""
                 title_to_count.setdefault(ctx["title"], 0)
                 if title_to_count[ctx["title"]] > max_per_paper:
-                    # print("We have already aded the paper {0} {1} times".format(ctx["title"], max_per_paper))
+                    # print("We have already added the paper {0} {1} times".format(ctx["title"], max_per_paper))
                     continue
                 else:
                     filtered_ctxs.append(ctx)

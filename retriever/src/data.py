@@ -201,7 +201,7 @@ def load_eval_data(cfg):
     path = cfg.evaluation.data.eval_data
     task_name = cfg.tasks.eval.task_name
     
-    # use lm_tokenizer to make sure the number of tokens consitent with the ones for PPL computation
+    # use lm_tokenizer to make sure the number of tokens consistent with the ones for PPL computation
     tokenizer = transformers.AutoTokenizer.from_pretrained(cfg.model.lm_model)
 
     if path.endswith('.jsonl'):
@@ -325,7 +325,7 @@ def batch_merged(flatten_input_ids, max_seq_length, stride, pad_token_id, flatte
         trg_len = end_loc - prev_end_loc
 
         # we feed begin_loc ~ prev_end_log ~ end_log
-        # but calculcate loss only for prev_end_log ~ end_log
+        # but calculate loss only for prev_end_log ~ end_log
         input_ids = flatten_input_ids[begin_loc:end_loc].copy()
         target_ids = flatten_input_ids[begin_loc+1:end_loc+1].copy()
 

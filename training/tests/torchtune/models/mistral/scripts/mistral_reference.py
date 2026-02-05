@@ -133,7 +133,7 @@ def apply_rotary_emb(
 
 
 """
-Reference impementation of FeedForward from:
+Reference implementation of FeedForward from:
 https://github.com/mistralai/mistral-src/blob/8598cf582091a596671be31990448e0620017851/one_file_ref.py#L152
 
 The original code structures this as stand-alone functions in

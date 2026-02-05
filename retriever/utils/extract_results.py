@@ -78,7 +78,7 @@ def extract_data_to_table(directory_path):
 
 
 """
-Automatic resutls extraction for dense retrieval. (new)
+Automatic results extraction for dense retrieval. (new)
 """
 def extract_dense_scaling_results(log_files, domain=None, plot=None):
     # Regular expression pattern to match the key-value pairs in the input string

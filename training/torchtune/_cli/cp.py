@@ -33,7 +33,7 @@ class Copy(Subcommand):
                 Copied file to ./lora_finetune_distributed.py
 
                 $ tune cp llama2/7B_full ./new_dir/my_custom_lora.yaml --make-parents
-                Copyied file to ./new_dir/my_custom_lora.yaml
+                Copied file to ./new_dir/my_custom_lora.yaml
 
             Need to see all possible recipes/configs to copy? Try running `tune ls`.
             """

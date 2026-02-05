@@ -47,8 +47,8 @@ class _CheckpointerInterface(Protocol):
     the output checkpoint has the same keys split across the same number of files as the original
     checkpoint. Being "state-dict invariant" allows users to seamlessly use torchtune checkpoints
     with their favorite post-training tools from the open-source ecosystem without writing
-    torchtune-specific convertors. To be "state-dict invariant", the ``load_checkpoint`` and
-    ``save_checkpoint`` methods make use of the weight convertors available in
+    torchtune-specific converters. To be "state-dict invariant", the ``load_checkpoint`` and
+    ``save_checkpoint`` methods make use of the weight converters available in
     ``torchtune/models/<model_folder>``.
 
     torchtune Checkpointers support two checkpointing scenarios:
@@ -358,7 +358,7 @@ class FullModelHFCheckpointer(_CheckpointerInterface):
         self._safe_serialization = safe_serialization
 
         # weight_map contains the state_dict key -> checkpoint file mapping so we can correctly
-        # parition the state dict into output checkpoint files. This is updated during checkpoint
+        # partition the state dict into output checkpoint files. This is updated during checkpoint
         # load
         self._weight_map: Dict[str, str] = None
 

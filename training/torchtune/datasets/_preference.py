@@ -94,7 +94,7 @@ class PreferenceDataset(Dataset):
             Message(role="assistant", content=transformed_sample[key_rejected]),
         ]
 
-        # TODO: Trunction differs from original DPO repo
+        # TODO: Truncation differs from original DPO repo
         # in DPO: first truncate prompts, then responses
         chosen_input_ids, c_masks = self._tokenizer.tokenize_messages(
             chosen_message,

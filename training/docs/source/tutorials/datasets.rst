@@ -234,7 +234,7 @@ Here is an example of a sample that is formatted with :class:`~torchtune.data.Al
 
     sample = {
         "instruction": "Classify the following into animals, plants, and minerals",
-        "input": "Oak tree, copper ore, elephant",
+        "input": "Oak tree, copper or, elephant",
     }
     prompt = AlpacaInstructTemplate.format(sample)
     print(prompt)
@@ -245,7 +245,7 @@ Here is an example of a sample that is formatted with :class:`~torchtune.data.Al
     # Classify the following into animals, plants, and minerals
     #
     # ### Input:
-    # Oak tree, copper ore, elephant
+    # Oak tree, copper or, elephant
     #
     # ### Response:
     #

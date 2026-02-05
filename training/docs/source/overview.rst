@@ -66,9 +66,9 @@ torchtune is a native-PyTorch library. While we provide integrations with the su
 
 torchtune is designed to be easy to understand, use and extend.
 
-- Composition over implementation inheritance - layers of inheritance for code re-use makes the code hard to read and extend
+- Composition over implementation inheritance - layers of inheritance for code reuse makes the code hard to read and extend
 - No training frameworks - explicitly outlining the training logic makes it easy to extend for custom use cases
-- Code duplication is preferred over unecessary abstractions
+- Code duplication is preferred over unnecessary abstractions
 - Modular building blocks over monolithic components
 
 

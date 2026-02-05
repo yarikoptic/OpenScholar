@@ -74,7 +74,7 @@ class PPOFullFinetuneRecipeSingleDevice(FTRecipeInterface):
             These features currently do not work together. For more details on optimizer in backward, please
             see this tutorial: https://pytorch.org/tutorials/intermediate/optimizer_step_in_backward_tutorial.html
 
-            This paramater can provide significant performance gains, since there the number of optimization steps
+            This parameter can provide significant performance gains, since there the number of optimization steps
             scales with ``ppo_epochs`` and ``batch_size``. Depending on the maximum sequence length sampled from the dataset,
             we've found that setting ``ppo_batch_size`` to the highest you can fit in memory, and `optimizer_in_bwd=True` to
             provide significant memory savings.

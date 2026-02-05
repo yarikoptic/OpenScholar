@@ -255,7 +255,7 @@ def tune_to_peft_adapter_weights(
     converted_state_dict = {}
     full_mapping = {}
     # Rather than recreate a separate mapping for LoRA adapter weights, we just
-    # re-use the _FROM_HF mapping for base model weights. We iterate over it twice:
+    # reuse the _FROM_HF mapping for base model weights. We iterate over it twice:
     # once to add mappings for LoRA A matrices and once to add mappings for LoRA B matrices.
     for k, v in _TO_PEFT_KEYS.items():
         full_mapping.update(

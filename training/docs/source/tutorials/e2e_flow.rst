@@ -7,7 +7,7 @@ End-to-End Workflow with torchtune
 In this tutorial, we'll walk through an end-to-end example of how you can fine-tune,
 evaluate, optionally quantize and then run generation with your favorite LLM using
 torchtune. We'll also go over how you can use some popular tools and libraries
-from the community seemlessly with torchtune.
+from the community seamlessly with torchtune.
 
 .. grid:: 2
 
@@ -418,7 +418,7 @@ The output should look something like this:
     Bandwidth achieved: 1391.84 GB/sec
 
 
-And thats it! Try your own prompt!
+And that's it! Try your own prompt!
 
 Uploading your model to the Hugging Face Hub
 --------------------------------------------

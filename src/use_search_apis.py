@@ -22,7 +22,7 @@ S2_API_KEY=os.environ["S2_API_KEY"]
 PES2O_INDEX_URL="YOUR_PES2O_INDEX_URL"
 
 keyword_extraction_prompt = """
-Suggest semantic scholar search APIs to retrieve relevant papers to answer the following question related to the most recent NLP research. The search queries must be short, and commma separated. Here's an example. I'll show one example and the test instance you should suggest the search queries. \n
+Suggest semantic scholar search APIs to retrieve relevant papers to answer the following question related to the most recent NLP research. The search queries must be short, and comma separated. Here's an example. I'll show one example and the test instance you should suggest the search queries. \n
 ##\n
 Question: How have prior work incorporated personality attributes to train personalized dialogue generation models?\n
 Search queries: personalized dialogue generation, personalized language models, personalized dialogue\n

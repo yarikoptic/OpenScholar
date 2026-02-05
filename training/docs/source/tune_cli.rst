@@ -86,7 +86,7 @@ You can find the access token `here <https://huggingface.co/docs/hub/en/security
 
 **Specify model files you don't want to download**
 
-Some checkpoint directories can be very large and it can eat up a lot of bandwith and local storage to download the all of the files every time, even if you might
+Some checkpoint directories can be very large and it can eat up a lot of bandwidth and local storage to download the all of the files every time, even if you might
 not need a lot of them. This is especially common when the same checkpoint exists in different formats. You can specify patterns to ignore to prevent downloading files
 with matching names. By default we ignore safetensor files, but if you want to include all files you can pass in an empty string.
 

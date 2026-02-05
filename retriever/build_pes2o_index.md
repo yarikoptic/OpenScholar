@@ -35,7 +35,7 @@ done
 ### Search
 Prepare your queries in a jsonl format with `query` as one key. E.g., `{'query': "Text used as a retrieval query", other_key: other_value}`.
 ```bash
-EVAL_DOMAIN=$EXP_ID  # self-defined exp id to distinguish outpu
+EVAL_DOMAIN=$EXP_ID  # self-defined exp id to distinguish output
 RAW_QUERY=$PATH_TO_QUERY_JSONL_FILE
 
 DS_NAME=pes2o_v3

@@ -90,7 +90,7 @@ class TestVisionTransformer:
 
     def test_fails_if_ar_none_and_multiple_tiles(self, vision_transformer):
         """
-        If aspect_ratio is none, then num_tiles shouldnt be greater than 1.
+        If aspect_ratio is none, then num_tiles shouldn't be greater than 1.
         Here the test passes if something actually fails under these conditions.
         """
         assert self.image.shape[2] > 1, "This test is not valid for num_tiles=1"
